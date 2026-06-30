@@ -1,4 +1,6 @@
-## Hi there 👋
+# 🛠️ Hi, I'm v1ruzzz1_0
+
+meh, too lazy to write a fancy profile readme right now. I swear I'll fix this later 😳
 
 <!--
 **V1ruzzz1-0/V1ruzzz1-0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
